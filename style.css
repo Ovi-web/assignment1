@@ -112,7 +112,7 @@ nav ul li a:hover{
 }
 
 .speakers{
-  border: solid 1px;
+  box-shadow: #888888  1px 1px 5px;
   border-color: #c6c6c6 ;
   border-radius: 10px;
   padding-bottom: 10px;
@@ -156,12 +156,176 @@ nav ul li a:hover{
 .packs{
   display: flex;
   flex-direction: row;
-  gap: 100px;
+  gap: 30px;
+  padding-top: 40px;
+  width: 1000px;
+  
+  
+}
+.standard{
+  text-align: left;
+  gap: 20px;
+  border-color:#a7a7a7;
+  border: 2px shadow;
+  padding: 30px;
+  border-radius: 10px;
+  width: 33%;
+  box-shadow: #888888 5px 5px 20px;
+}
+.team{
+  text-align: left;
+  gap: 20px;
+  border-color:#888888;
+  border: 2px shadow;
+  padding: 30px;
+  border-radius: 10px;
+  width: 33%;
+  background-color: #f8f9fb;
+  box-shadow: #888888 5px 5px 20px;
+}
+.pro{
+  text-align: left;
+  gap: 20px;
+  border-color:#888888;
+  border: 2px solid;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #0d1b2a;
+  width: 33%;
+}
+.pack-title{
+  font-size: 13px;
+  text-transform: uppercase;
+  line-height: 0px;
+  color: #888888 ;
+}
+.pack-title-different{
+  font-size: 13px;
+  text-transform: uppercase;
+  line-height: 0px;
+  color: #93C5FD ;
+}
+.pack-price{
+  font-size: 44px;
+  line-height: 20px;
+}
+.pack-price-different{
+  font-size: 44px;
+  line-height: 15px;
+  color: white;
+}
+.pack-count{
+  font-size: 13px;
+  color: #888888;
+  line-height: 0px;
+  padding-bottom: 20px;
+}
+.pack-count-different{
+  font-size: 13px;
+  color: #FFFFFF;
+  line-height: 0px;
+  padding-bottom: 20px;
+}
+hr{
+  color: #E5E7EB;
+}
+.different-hr{
+  color: #ffffff;
+}
+.pack-features{
+  text-align: left;
+  padding-left: 13px;
+
+}
+.pack-features li::marker{
+  color:#93C5FD ;
+
+}
+.features {
+  color: #333333;
+  font-size: 14px;
+  line-height: 20px;
+  
+  
+}
+.pro-features {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 20px;
+
   
 }
 
+.common-btn{
+  font-weight:600 ;
+  font-size: 14px;
+  width: 100%;
+  display: block;
+  text-align: center;
+  padding: 8px;
+  border-radius: 8px;
+  border-color: #387ce9;
+  background-color: #FFFFFF;
+}
+.pricing-btn{
+  font-weight:600 ;
+  font-size: 14px;
+  width: 100%;
+  display: block;
+  text-align: center;
+  padding: 8px;
+  border-radius: 8px;
+  border-color:#2563eb ;
+  background-color: #2563eb;
+  color: white;
+}
+
+
 
 /* Challange Section's Desgin */
+.faq-section {
+  padding: 80px 0;
+  background-color: #f7f9fc;
+  font-family: Helvetica, Arial, sans-serif;
+}
 
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  color: #1a1a1a;
+  margin-bottom: 50px;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 30px;
+}
+
+.faq-item {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid #0056b3;
+}
+
+.faq-item h3 {
+  font-size: 20px;
+  color: #002b5c;
+  margin-bottom: 15px;
+}
+
+.faq-item p {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.6;
+}
 
 /* Footer Design */
