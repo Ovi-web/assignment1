@@ -21,6 +21,10 @@ body{
   margin: 0px;
 }
 
+.section-title{
+  font-size: 56px;
+  line-height: 0px;
+}
 
 /* Navigation Design */
 
@@ -92,10 +96,69 @@ nav ul li a:hover{
 
 /* Meet the Speakers Section's Desgin */
 
+.meet-the-speaker{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.all-speakers{
+  padding-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
+  gap: 40px;
+  
+}
+
+.speakers{
+  border: solid 1px;
+  border-color: #c6c6c6 ;
+  border-radius: 10px;
+  padding-bottom: 10px;
+}
+
+.speaker-content{
+  padding: 20px;
+  line-height: 10px;
+}
+
+.speakers-image{
+  border-radius: 10px 10px 0px 0px;
+}
+
+.expertise{
+  color: #2563EB;
+  font-size: 12px;
+}
+.speakers-name{
+  color: #0D1B2A;
+  font-size: 20px;
+}
+.speakers-position{
+  color: #575757;
+  font-size: 14px;
+}
+
 
 
 /* Pricing section's design */
 
+.secure-spot{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0px 20px 50px 20px;
+}
+.section-paragraph{
+  line-height: 10px;
+}
+.packs{
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  
+}
 
 
 /* Challange Section's Desgin */
