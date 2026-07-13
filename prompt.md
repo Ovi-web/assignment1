@@ -1,4 +1,4 @@
-Act as an expert Frontend Developer . I am working on a Dev Conference landing page assignment using basic HTML and CSS only. I need to complete a challenging "Something Missing?" section so suggest me best option for that as I send you the image of my page. I am thinking about faq seciton .
+Act as an expert Frontend Developer . I am working on a Dev Conference landing page assignment using basic HTML and CSS only. I need to complete a challenge "Something Missing?" section so suggest me best option for that as I send you the image of my page. I am thinking about faq seciton .
 
 Please follow these requirements as i need:
 1. The FAQ questions and answers must be meaningful and easy understandable for the beginer like me.
